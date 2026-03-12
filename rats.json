@@ -1,0 +1,32 @@
+[
+{
+"name":"Black",
+"gene":"aa",
+"image":"https://upload.wikimedia.org/wikipedia/commons/3/3e/Black_rat_pet.jpg"
+},
+
+{
+"name":"Blue",
+"gene":"aa gg",
+"image":"https://upload.wikimedia.org/wikipedia/commons/0/04/Blue_rat.jpg"
+},
+
+{
+"name":"Mink",
+"gene":"aa mm",
+"image":"https://upload.wikimedia.org/wikipedia/commons/4/48/Mink_rat.jpg"
+},
+
+{
+"name":"Lilac",
+"gene":"aa mm gg",
+"image":"https://upload.wikimedia.org/wikipedia/commons/e/e3/Lilac_rat.jpg"
+},
+
+{
+"name":"Champagne",
+"gene":"aa pp",
+"image":"https://upload.wikimedia.org/wikipedia/commons/d/d5/Champagne_rat.jpg"
+}
+
+]
